@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Traffic Light & Grade Trainer</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <header>
+    <h1>🚗 Traffic Light & Grade Trainer</h1>
+    <p>Learn how to respond to traffic lights and convert grades using switch statements</p>
+  </header>
+
+  <nav>
+    <a href="#traffic">🚦 Traffic Situations</a>
+    <a href="#grade">🎓 Grade Converter</a>
+  </nav>
+
+  <main>
+
+    <!-- 🚦 Traffic Light Trainer Section -->
+    <section id="traffic">
+      <h2>🚦 Traffic Light Situations</h2>
+      <p>Type in any of these traffic light conditions and see what action a driver should take:</p>
+
+      <div class="symbols">
+        <!-- Solid Lights -->
+        <div class="symbol-box"><span>🔴</span><span>Red</span></div>
+        <div class="symbol-box"><span>🟡</span><span>Yellow</span></div>
+        <div class="symbol-box"><span>🟢</span><span>Green</span></div>
+
+        <!-- Flashing Lights -->
+        <div class="symbol-box"><span>🚨</span><span>Flashing Red</span></div>
+        <div class="symbol-box"><span>⚠️</span><span>Flashing Yellow</span></div>
+
+        <!-- Arrow Lights -->
+        <div class="symbol-box"><span>🔴⬅️</span><span>Red Left Arrow</span></div>
+        <div class="symbol-box"><span>🟡⬅️</span><span>Yellow Left Arrow</span></div>
+        <div class="symbol-box"><span>🟢⬅️</span><span>Green Left Arrow</span></div>
+
+        <div class="symbol-box"><span>🔴➡️</span><span>Red Right Arrow</span></div>
+        <div class="symbol-box"><span>🟡➡️</span><span>Yellow Right Arrow</span></div>
+        <div class="symbol-box"><span>🟢➡️</span><span>Green Right Arrow</span></div>
+
+        <div class="symbol-box"><span>🔴⬆️</span><span>Red Straight Arrow</span></div>
+        <div class="symbol-box"><span>🟡⬆️</span><span>Yellow Straight Arrow</span></div>
+        <div class="symbol-box"><span>🟢⬆️</span><span>Green Straight Arrow</span></div>
+
+        <!-- Special Signals -->
+        <div class="symbol-box"><span>⚫</span><span>Dark Signal</span></div>
+        <div class="symbol-box"><span>❌</span><span>Malfunction</span></div>
+        <div class="symbol-box"><span>🚶</span><span>Pedestrian Signal</span></div>
+        <div class="symbol-box"><span>🚸</span><span>School Zone Light</span></div>
+      </div>
+
+      <label for="lightInput">Enter traffic light situation (e.g., red, green left arrow, flashing yellow):</label>
+      <input type="text" id="lightInput" placeholder="Type here..." />
+      <button onclick="checkLight()">Check Response</button>
+      <p id="lightOutput" class="output"></p>
+    </section>
+
+    <!-- 🎓 Grade Converter Section -->
+    <section id="grade">
+      <h2>🎓 Grade to Letter Converter</h2>
+      <label for="gradeInput">Enter numeric grade (0–100):</label>
+      <input type="number" id="gradeInput" placeholder="e.g. 87.5" min="0" max="100" step="0.1" />
+      <button onclick="convertGrade()">Convert Grade</button>
+      <p id="gradeOutput" class="output"></p>
+
+      <h3>📊 Grading Scale</h3>
+      <table class="grade-table">
+        <tr><th>Percentage Range</th><th>Letter Grade</th></tr>
+        <tr><td>94–100%</td><td>A</td></tr>
+        <tr><td>90–93.9%</td><td>A-</td></tr>
+        <tr><td>87–89.9%</td><td>B+</td></tr>
+        <tr><td>84–86.9%</td><td>B</td></tr>
+        <tr><td>80–83.9%</td><td>B-</td></tr>
+        <tr><td>77–79.9%</td><td>C+</td></tr>
+        <tr><td>74–76.9%</td><td>C</td></tr>
+        <tr><td>70–73.9%</td><td>C-</td></tr>
+        <tr><td>67–69.9%</td><td>D+</td></tr>
+        <tr><td>64–66.9%</td><td>D</td></tr>
+        <tr><td>60–63.9%</td><td>D-</td></tr>
+        <tr><td>Below 60%</td><td>F</td></tr>
+      </table>
+    </section>
+
+  </main>
+
+  <footer>
+    &copy; 2025 Traffic & Grade Trainer | Created using switch statements in JavaScript
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
